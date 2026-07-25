@@ -5,6 +5,7 @@ from app.schemas.auth import (
     UserRegister,
     UserResponse,
 )
+from app.schemas.user import UserListResponse, UserUpdate
 
 __all__ = [
     "UserRegister",
@@ -12,4 +13,6 @@ __all__ = [
     "TokenResponse",
     "RefreshTokenRequest",
     "UserResponse",
+    "UserUpdate",
+    "UserListResponse",
 ]
